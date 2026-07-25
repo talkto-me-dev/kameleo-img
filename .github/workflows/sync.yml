@@ -10,9 +10,9 @@ jobs:
         run: docker pull --platform linux/amd64 kameleo/kameleo-app:latest
 
       - name: Login to ACR
-        run: echo "${{ secrets.ACR_PASSWORD }}" | docker login -u "${{ secrets.ACR_USERNAME }}" --password-stdin registry.cn-hangzhou.aliyuncs.com
+        run: echo "${{ secrets.ACR_PASSWORD }}" | docker login -u "${{ secrets.ACR_USERNAME }}" --password-stdin container-registry-registry.cn-hangzhou.cr.aliyuncs.com
 
       - name: Tag & Push to ACR
         run: |
-          docker tag kameleo/kameleo-app:latest registry.cn-hangzhou.aliyuncs.com/talktome/kameleo-app:latest
-          docker push registry.cn-hangzhou.aliyuncs.com/talktome/kameleo-app:latest
+          docker tag kameleo/kameleo-app:latest container-registry-registry.cn-hangzhou.cr.aliyuncs.com/talktome/kameleo-app:latest
+          docker push container-registry-registry.cn-hangzhou.cr.aliyuncs.com/talktome/kameleo-app:latest
