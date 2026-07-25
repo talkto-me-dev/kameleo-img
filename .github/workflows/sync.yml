@@ -14,5 +14,5 @@ jobs:
 
       - name: Tag & Push to ACR
         run: |
-          docker tag kameleo/kameleo-app:latest container-registry-registry.cn-hangzhou.cr.aliyuncs.com/talktome/kameleo-app:latest
-          docker push container-registry-registry.cn-hangzhou.cr.aliyuncs.com/talktome/kameleo-app:latest
+          docker tag kameleo/kameleo-app:latest container-registry-registry.cn-hangzhou.cr.aliyuncs.com/kameleo/kameleo-app:latest
+          docker push container-registry-registry.cn-hangzhou.cr.aliyuncs.com/kameleo/kameleo-app:latest
